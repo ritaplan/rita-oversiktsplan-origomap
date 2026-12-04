@@ -7,7 +7,18 @@ Det här är ett tillägg till QGIS-pluginet [Rita Översiktsplan](https://githu
 gör webbkartan: texten ur planhandlingen (Word), planens objekt och kopplingarna mellan avsnitt och objekt. Arkivet
 här sätter in webbkartans textdel i en Origo-sida och ställer in GeoServer för den.
 
-> **Enklast: exportera från pluginet.** I Rita Översiktsplan 0.1.29 har dialogen *Webbkarta förhandsvisning* paketet
+**Prova testkartan:** <https://31.70.120.92/oversiktsplan/> – en påhittad översiktsplan för Exempelstads kommun,
+med Origo och GeoServer på samma sätt som här.
+
+![Avsnittet om Norrby: kartan zoomar till utvecklingsområdet och markerar det](docs/bilder/avsnitt-norrby.png)
+
+*Ett avsnitt om ett område: kartan zoomar dit och markerar det. Namnet i texten är en länk till objektet i kartan.*
+
+![Avsnittet Grön- och blåstruktur: kartan visar hela temat utvecklingsinriktning](docs/bilder/tema-gron-och-blastruktur.png)
+
+*Ett avsnitt om ett tema: kartan byter till temat (här utvecklingsinriktningen) och visar det som avsnittet handlar om.*
+
+> **Enklast: exportera från pluginet.** I Rita Översiktsplan 0.1.29 har dialogen *Webbkarta* paketet
 > *Origo med GeoServer*, som gör samma sida och samma GeoServer-skript som verktygen här, direkt ur planen i QGIS.
 > Verktygen i det här arkivet behövs när du bara har en fristående webbkarta (mappen från pluginets export) och vill
 > göra Origo-sidan på servern, eller vill bygga in stegen i en egen publicering.
@@ -41,7 +52,7 @@ här sätter in webbkartans textdel i en Origo-sida och ställer in GeoServer f�
 
 1. **I QGIS, med Rita Översiktsplan:**
    - Skapa bokmärken i planhandlingen och koppla avsnitten till planens innehåll.
-   - Skriv webbkartan (*Webbkarta förhandsvisning*) till en mapp.
+   - Skriv webbkartan (*Webbkarta*) till en mapp.
    - Spara stilarna med *Spara stilar för GeoServer (SLD)…* till en annan mapp.
 2. **Bygg sidan:**
 
