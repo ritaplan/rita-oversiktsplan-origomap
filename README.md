@@ -103,8 +103,9 @@ med Origo och GeoServer på samma sätt som här.
 
 ## Kända begränsningar
 
-- Bara SWEREF 99 TM i Origo-kartan, och bara OpenStreetMap som bakgrund.
-- Sidan byggs för hand med verktygen. Pluginet gör den inte själv än.
+- `skapa_sida.py` gör bara kartor i SWEREF 99 TM med OpenStreetMap som bakgrund. `origo.js` klarar också en WMS som
+  bakgrund. Rita Översiktsplan 0.1.33 exporterar själv ett Origo-paket, där du kan välja en lokal SWEREF 99-zon och en
+  WMS-bakgrund.
 - Stilarna är QGIS SLD 1.1 med pluginets anpassningar för GeoServer. Egna punktsymboler (SVG) laddas upp bredvid
   stilarna, men det är inte provat med en riktig plan.
 - GeoServers objektinfo används inte: ett klick i kartan visar textdelens egen info.

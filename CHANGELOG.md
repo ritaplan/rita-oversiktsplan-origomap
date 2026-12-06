@@ -2,6 +2,17 @@
 
 Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/). Versionerna är förhandsversioner.
 
+## [0.1.1] – 2026-12-06 – origo.js från Rita Översiktsplan 0.1.33
+
+- **`origomap/origo.js` från Rita Översiktsplan 0.1.33:**
+  - Bakgrunden kan vara en WMS (lagret i gruppen `background` i `index.json`), inte bara OpenStreetMap. Den tonas ned
+    på samma sätt.
+  - Sidan säger till om planen i GeoServer har ändrats efter exporten (`kontroll` i `teman.json`). Det kräver
+    `textkarta.js` från 0.1.33; med en äldre textkarta, eller utan `kontroll`, hoppas kontrollen över.
+- `skapa_sida.py` skriver ännu inte `kontroll` eller en WMS-bakgrund, så sidor som det bygger har OpenStreetMap och
+  ingen kontroll, som förut. Origo-paketet som Rita Översiktsplan 0.1.33 exporterar har båda.
+- README: länk till testkartan och skärmbilder.
+
 ## [0.1.0] – första versionen
 
 - **Origo-sida med översiktsplanens text:** `origomap/origo.js` och `origo.css` sätter in textdelen från Rita
