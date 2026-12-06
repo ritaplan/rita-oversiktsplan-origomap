@@ -1,0 +1,14 @@
+# Håller de fastlåsta versionerna av GitHub Actions (se .github/workflows/) uppdaterade. Repot har inga egna Python- eller
+# npm-paket: verktygen använder bara Pythons standardbibliotek, och Origo hämtas av den som publicerar.
+version: 2
+updates:
+  - package-ecosystem: github-actions
+    directory: /
+    schedule:
+      interval: weekly
+    # Stegen i github/codeql-action måste ha samma version (annars fallerar analysen), så de uppdateras i samma förslag
+    groups:
+      codeql-action:
+        patterns:
+          - "github/codeql-action"
+          - "github/codeql-action/*"

@@ -2,6 +2,12 @@
 
 Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/). Versionerna är förhandsversioner.
 
+## Ej utgiven
+
+- Automatiska kontroller på GitHub, som i organisationens övriga repon: testerna (`tests/`), kodanalys med CodeQL
+  (JavaScript och Python), OpenSSF Scorecard och Dependabot för GitHub Actions.
+- README länkar till tillägget för Hajk, [rita-oversiktsplan-hajk](https://github.com/ritaplan/rita-oversiktsplan-hajk).
+
 ## [0.1.1] – 2026-12-06 – origo.js från Rita Översiktsplan 0.1.33
 
 - **`origomap/origo.js` från Rita Översiktsplan 0.1.33:**

@@ -5,7 +5,8 @@ ett avsnitt visar kartan temat och markerar det som avsnittet handlar om. Kartbi
 
 Det här är ett tillägg till QGIS-pluginet [Rita Översiktsplan](https://github.com/ritaplan/rita-oversiktsplan). Pluginet
 gör webbkartan: texten ur planhandlingen (Word), planens objekt och kopplingarna mellan avsnitt och objekt. Arkivet
-här sätter in webbkartans textdel i en Origo-sida och ställer in GeoServer för den.
+här sätter in webbkartans textdel i en Origo-sida och ställer in GeoServer för den. Samma sak för Hajk finns i
+[rita-oversiktsplan-hajk](https://github.com/ritaplan/rita-oversiktsplan-hajk).
 
 **Prova testkartan:** <https://31.70.120.92/oversiktsplan/> – en påhittad översiktsplan för Exempelstads kommun,
 med Origo och GeoServer på samma sätt som här.
