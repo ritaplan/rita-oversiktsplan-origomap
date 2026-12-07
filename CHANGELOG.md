@@ -2,7 +2,7 @@
 
 Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/). Versionerna är förhandsversioner.
 
-## Ej utgiven
+## [0.1.2] – 2026-12-07 – tangentbordet och skärmläsare
 
 - `origomap/origo.js` från Rita Översiktsplan (efter 0.1.33): kartan går att nå med Tab och flytta och zooma med
   tangentbordet (pilarna, + och −) när den har fokus, och har en beskrivning för skärmläsare. Fokusramen kommer med
