@@ -4,6 +4,9 @@ Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/). Versi
 
 ## Ej utgiven
 
+- `origomap/origo.js` från Rita Översiktsplan (efter 0.1.33): kartan går att nå med Tab och flytta och zooma med
+  tangentbordet (pilarna, + och −) när den har fokus, och har en beskrivning för skärmläsare. Fokusramen kommer med
+  `textkarta.css` i nästa version av pluginet.
 - Automatiska kontroller på GitHub, som i organisationens övriga repon: testerna (`tests/`), kodanalys med CodeQL
   (JavaScript och Python), OpenSSF Scorecard och Dependabot för GitHub Actions.
 - README länkar till tillägget för Hajk, [rita-oversiktsplan-hajk](https://github.com/ritaplan/rita-oversiktsplan-hajk).
