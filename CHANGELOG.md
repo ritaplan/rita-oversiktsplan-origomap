@@ -2,6 +2,17 @@
 
 Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/). Versionerna är förhandsversioner.
 
+## [0.1.3] – 2026-12-11 – tänd och släck i teckenförklaringen
+
+- `origomap/origo.js` från Rita Översiktsplan 0.1.35–0.1.36: varje rad i teckenförklaringen har en kryssruta som tänder och
+  släcker innehållet i kartan. Det släckta ritas inte av GeoServer (`CQL_FILTER`, ett filter per lager; ett lager där
+  allt är släckt hämtas inte). Beräkningen av lager, stilar och filter ligger nu i `textkarta.js`
+  (`Textkarta.wmsParams`), så sidan **kräver `textkarta.js` från Rita Översiktsplan 0.1.35** eller senare.
+- Skalstocken täcker inte längre teckenförklaringen i bredare fönster: teckenförklaringen ställer sig ovanför den,
+  var Origo än placerar den (`origo.js` och `origo.css` från Rita Översiktsplan 0.1.36).
+- `skapa_sida.py` skriver `lagerinfo` i `teman.json`: gruppen, geometrin och fältet med värdet för varje lager.
+- Provad på testkartan med GeoServer 3.0.2 och Origo 2.10.
+
 ## [0.1.2] – 2026-12-07 – tangentbordet och skärmläsare
 
 - `origomap/origo.js` från Rita Översiktsplan (efter 0.1.33): kartan går att nå med Tab och flytta och zooma med

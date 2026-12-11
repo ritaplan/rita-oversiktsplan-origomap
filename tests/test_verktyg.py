@@ -84,6 +84,15 @@ class PageTests(unittest.TestCase):
                          ["op:innehall_op_utvecklingsinriktning_line", "op:innehall_op_utvecklingsinriktning_point"])
         self.assertEqual(themes["teman"][LONG], ["op:innehall_op_sarskiltvardefullkulturmiljo_polygon"])
 
+    def test_each_layer_says_which_legend_rows_it_draws_so_they_can_be_turned_off(self):
+        info = self.read("teman.json")["lagerinfo"]
+        self.assertEqual(set(info), set(self.read("teman.json")["ordning"]))
+        self.assertEqual(info["op:innehall_op_utvecklingsinriktning_line"],
+                         {"grupp": "utvecklingsinriktning", "geometri": "linje", "falt": "kompletterandeInnehallstyp"})
+        self.assertEqual(info["op:innehall_op_markochvattenanvandning_polygon"],
+                         {"grupp": "markochvattenanvandning", "geometri": "yta", "falt": "innehallstyp_varde"})
+        self.assertEqual(info["op:innehall_op_sarskiltvardefullkulturmiljo_polygon"]["grupp"], LONG)
+
     def test_origo_gets_one_image_layer_from_the_wms(self):
         config = self.read("index.json")
         plan_layers = [l for l in config["layers"] if l["group"] == "plan"]
