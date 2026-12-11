@@ -83,7 +83,7 @@ def plan_layers(plan: dict, postgis: bool = True) -> list[dict]:
         entry = found.setdefault(source, {
             "tabell": source, "lager": db_name(source, postgis), "grupp": group,
             "geometri": "polygon" if group in POLYGON_ONLY else GEOMETRY.get(geometry, geometry),
-            "teckengeometri": geometry,  # geometrin som i teckenförklaringen (yta, linje, punkt)
+            "teckengeometri": geometry,  # geometrin som i lagerpanelen (yta, linje, punkt)
             "titel": props.get("gruppnamn") or group, "antal": 0})
         entry["antal"] += 1
     return sorted(found.values(), key=lambda e: (e["grupp"] == BOUNDARY, DRAWING_ORDER.get(e["geometri"], 0)))
@@ -96,7 +96,7 @@ def origo_config(plan: dict, layers: list[dict], wms: str, workspace: str) -> di
     config = dict(PROJECTION)
     config.update({
         "target": "#app-wrapper",
-        "controls": [],  # textkartan har egen teckenförklaring, info och Hela planen
+        "controls": [],  # textkartan har egen lagerpanel, info och Hela planen
         "pageSettings": {"mapGrid": {"visible": False}},
         "featureinfoOptions": {"infowindow": "overlay", "pinning": False},
         "source": {workspace: {"url": wms}},
@@ -115,7 +115,7 @@ def origo_config(plan: dict, layers: list[dict], wms: str, workspace: str) -> di
 
 def layer_info(layers: list[dict], workspace: str) -> dict[str, dict]:
     """Per lager i GeoServer: gruppen, geometrin och fältet som teckenförklaringens värden kommer ur. Med dem ber
-    sidan GeoServer att inte rita det som läsaren släckt i teckenförklaringen (``CQL_FILTER``)."""
+    sidan GeoServer att rita det som läsaren tänt i lagerpanelen och inte det släckta (``CQL_FILTER``)."""
     return {f"{workspace}:{layer['lager']}": {"grupp": layer["grupp"], "geometri": layer.get("teckengeometri", ""),
                                               "falt": VALUE_FIELD.get(layer["grupp"], DEFAULT_VALUE_FIELD)}
             for layer in layers}
@@ -123,7 +123,7 @@ def layer_info(layers: list[dict], workspace: str) -> dict[str, dict]:
 
 def themes(layers: list[dict], workspace: str) -> dict:
     """teman.json för origo.js: lagret i Origo, ritordningen, tema (gruppen i plan.json) -> lagernamn och
-    uppgifterna om varje lager för teckenförklaringens kryssrutor (``lagerinfo``)."""
+    uppgifterna om varje lager för lagerpanelens kryssrutor (``lagerinfo``)."""
     boundary = next((l["lager"] for l in layers if l["grupp"] == BOUNDARY), layers[0]["lager"])
     result: dict[str, list[str]] = {}
     for layer in layers:

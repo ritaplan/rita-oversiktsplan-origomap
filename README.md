@@ -33,13 +33,16 @@ med Origo och GeoServer på samma sätt som här.
   textdelen med Origos karta i stället.
 - Planens lager är **ett** WMS-lager i Origo, ritat som en enda bild. När temat byts i texten ändrar `origo.js` vilka
   tabeller GeoServer ritar (`LAYERS`), så att bara temat och planens gräns syns.
-- Teckenförklaringen har en kryssruta per rad. Det som läsaren släcker ber `origo.js` GeoServer att inte rita
-  (`CQL_FILTER`, ett filter per lager, med uppgifterna i `lagerinfo` i `teman.json`). Kräver `textkarta.js` från
-  Rita Översiktsplan 0.1.35 eller senare.
+- Knappen **Lager** (rund, under *Hela planen* uppe till vänster) fäller ut lagerpanelen mellan texten och kartan:
+  alla planens lager med symboler och kryssrutor, så att läsaren kan tända och släcka vad som helst, också lager i
+  andra teman. *Återställ till vyn* tar kartan tillbaka till det avsnittet visar. `origo.js` ber GeoServer rita de
+  tända lagren (`LAYERS`) och inte de släckta värdena (`CQL_FILTER`, ett filter per lager, med uppgifterna i
+  `lagerinfo` i `teman.json`). **Kräver `textkarta.js`, `textkarta.css` och `index.html` från Rita Översiktsplan
+  0.1.37** eller senare.
 - GeoServer ritar med stilarna utan etiketter (`<lager>_utan_text`). Namnen i kartan skriver textdelen själv, ovanpå
   markeringen, så att de inte blir dubbla.
 - Bakgrunden är OpenStreetMap, alltid nedtonad. Origos egen lagerlista, objektinfo och knappen för stor karta tas bort:
-  textdelen har egen teckenförklaring, egen info med länkar till texten och knappen *Hela planen*.
+  textdelen har egen lagerpanel, egen info med länkar till texten och knappen *Hela planen*.
 - Kartan är i SWEREF 99 TM. GeoServer räknar om planens lager om planen har ett annat koordinatsystem.
 
 ## Det här behövs
@@ -99,7 +102,7 @@ med Origo och GeoServer på samma sätt som här.
 
 | Fil | Vad |
 |---|---|
-| `origomap/origo.js` | startar Origo och textdelen, byter lager, stil och filter i GeoServer efter temat och teckenförklaringen, placerar knapparna |
+| `origomap/origo.js` | startar Origo och textdelen, byter lager, stil och filter i GeoServer efter temat och lagerpanelen, placerar knapparna |
 | `origomap/origo.css` | textdelens knappar i Origos stil, Origos skalstock och källor på rätt plats |
 | `verktyg/skapa_sida.py` | bygger sidan: `index.html`, Origos `index.json`, `teman.json` (tema → lager, `lagerinfo`) och lagerlistan för GeoServer |
 | `verktyg/konfigurera_geoserver.py` | ställer in GeoServer via REST |

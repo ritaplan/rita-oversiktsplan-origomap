@@ -2,6 +2,17 @@
 
 Formatet följer [Keep a Changelog](https://keepachangelog.com/sv/1.1.0/). Versionerna är förhandsversioner.
 
+## [0.1.4] – 2026-12-11 – lagerpanel
+
+- `origomap/origo.js` och `origo.css` från Rita Översiktsplan 0.1.37: teckenförklaringen är ersatt av en lagerpanel.
+  Knappen **Lager** står som en rund knapp under *Hela planen* uppe till vänster och fäller ut panelen mellan texten
+  och kartan (i mobilen bara över kartan). Läsaren kan tända och släcka alla planens lager, också i andra teman än
+  det avsnittet visar, och *Återställ till vyn* tar kartan tillbaka. GeoServer ritar de tända lagren (`LAYERS` och
+  `CQL_FILTER` ur `Textkarta.wmsParams`).
+- Sidan **kräver `textkarta.js`, `textkarta.css` och `index.html` från Rita Översiktsplan 0.1.37** eller senare. Med
+  en äldre textdel kan kartan visa alla lager när läsaren släcker något.
+- `origo.js` mäter inte längre Origos skalstock (knappen står inte där).
+
 ## [0.1.3] – 2026-12-11 – tänd och släck i teckenförklaringen
 
 - `origomap/origo.js` från Rita Översiktsplan 0.1.35–0.1.36: varje rad i teckenförklaringen har en kryssruta som tänder och
