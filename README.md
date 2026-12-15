@@ -8,7 +8,7 @@ gör webbkartan: texten ur planhandlingen (Word), planens objekt och kopplingarn
 här sätter in webbkartans textdel i en Origo-sida och ställer in GeoServer för den. Samma sak för Hajk finns i
 [rita-oversiktsplan-hajk](https://github.com/ritaplan/rita-oversiktsplan-hajk).
 
-**Prova testkartan:** <https://31.70.120.92/oversiktsplan/> – en påhittad översiktsplan för Exempelstads kommun,
+**Prova testkartan:** <https://ritaplan.xyz/oversiktsplan/> – en påhittad översiktsplan för Exempelstads kommun,
 med Origo och GeoServer på samma sätt som här.
 
 ![Avsnittet om Norrby: kartan zoomar till utvecklingsområdet och markerar det](docs/bilder/avsnitt-norrby.png)
