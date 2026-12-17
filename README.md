@@ -1,5 +1,9 @@
 # Rita Översiktsplan – Origo-karta
 
+> **Arkiverat i december 2026.** Det här arkivet uppdateras inte längre. Rita Översiktsplan gör samma sida och
+> samma skript direkt ur QGIS: dialogen *Webbkarta* → *Exportera* → *Origo med GeoServer*. Se
+> [handboken](https://github.com/ritaplan/rita-oversiktsplan/blob/main/docs/handbok/webbkarta.md#origo-med-geoserver).
+
 Översiktsplanens text bredvid en [Origo](https://github.com/origo-map/origo)-karta. Texten styr kartan: när du läser
 ett avsnitt visar kartan temat och markerar det som avsnittet handlar om. Kartbilden kommer från GeoServer.
 
